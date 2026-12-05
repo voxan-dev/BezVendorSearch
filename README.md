@@ -44,7 +44,7 @@ automatically as soon as you type.
 
 ## Limits
 
-- Not yet tested in the client. If the in-place filter does not work, the bar shows
+- If the in-place filter does not work, the bar shows
   "Vendor list not recognised" and the separate list takes over.
 - Sell/buyback tabs are filtered only if their rows carry an item as data.
 - If the vendor groups items under headers, hidden rows may leave gaps inside a group.
