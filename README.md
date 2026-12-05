@@ -1,3 +1,5 @@
+<img width="1381" height="824" alt="image" src="https://github.com/user-attachments/assets/39b57500-936a-4df4-9b1e-e0ad62c1847d" />
+
 # BezVendorSearch – Vendor search for WildStar
 
 **English** · [Deutsch](docs/README.de.md) · [Français](docs/README.fr.md)
